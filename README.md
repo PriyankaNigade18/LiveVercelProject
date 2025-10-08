@@ -1,0 +1,3 @@
+# Automation Playground Mirror (Priyanka)
+
+This is a minimal Next.js app...

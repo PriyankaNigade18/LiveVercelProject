@@ -1,0 +1,1 @@
+export default function Alerts() { return (<div className='container'><div className='card'><h2>Alerts Practice</h2><button className='button' onClick={()=>alert('This is a JS alert')}>Show Alert</button></div></div>) }

@@ -1,0 +1,1 @@
+export default function handler(req, res) { const cookie = req.headers.cookie || ''; if (cookie.includes('auth=1')) { return res.status(200).json({ authenticated: true, user: { name: 'Priyanka', email: 'admin@email.com' } }); } return res.status(200).json({ authenticated: false }); }
